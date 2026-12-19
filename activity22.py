@@ -75,7 +75,7 @@ print("Total characters:", count)
 
 print()
 print("=== 6. Search for a character ===")
-search = "Asta"
+search = "Minato"
 found = False
 for catergory, titles in anime.items():
     for titles, characters in titles.items():
